@@ -86,6 +86,7 @@ public class Article {
         return name + " (" + String.format("%.2f", unitPrice) + " лв.)";
     }
 
+    // обектът си връща данните под формата на масив за addRow на таблицата
     public Object[] getProperties() {
         return new Object[] {
             articleID, articleGroup, name, barcode,

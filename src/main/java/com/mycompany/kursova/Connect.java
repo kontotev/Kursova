@@ -4,6 +4,9 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
+/**
+ * Държи една отворена връзка към базата данни Relational_2.db.
+ */
 public class Connect implements AutoCloseable {
 
     private static final String DEFAULT_URL = "jdbc:sqlite:Relational_2.db";
