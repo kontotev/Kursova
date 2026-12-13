@@ -182,6 +182,8 @@ public class MainForm extends javax.swing.JFrame {
         lblStatus = new javax.swing.JLabel();
         lblClock = new javax.swing.JLabel();
         jMenuBar1 = new javax.swing.JMenuBar();
+        mnuCatalog = new javax.swing.JMenu();
+        miList = new javax.swing.JMenuItem();
         mnuView = new javax.swing.JMenu();
         miToggleFields = new javax.swing.JMenuItem();
 
@@ -254,6 +256,15 @@ public class MainForm extends javax.swing.JFrame {
 
         getContentPane().add(pnlBottom, java.awt.BorderLayout.SOUTH);
 
+        mnuCatalog.setText("Книжарница");
+
+        miList.setText("Каталог артикули...");
+        miList.addActionListener(this::miListActionPerformed);
+        mnuCatalog.add(miList);
+
+
+        jMenuBar1.add(mnuCatalog);
+
         mnuView.setText("Изглед");
 
         miToggleFields.setText("Показване само на задължителни полета");
@@ -311,6 +322,10 @@ public class MainForm extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btnAddActionPerformed
 
+    private void miListActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miListActionPerformed
+        new ArticleListForm(db).setVisible(true);
+    }//GEN-LAST:event_miListActionPerformed
+
     private void miToggleFieldsActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miToggleFieldsActionPerformed
         if (!bOnlyReqFields) {
             lblGroup.setVisible(false);
@@ -345,6 +360,8 @@ public class MainForm extends javax.swing.JFrame {
     private javax.swing.JLabel lblStatus;
     private javax.swing.JLabel lblSupplier;
     private javax.swing.JLabel lblUnitPrice;
+    private javax.swing.JMenuItem miList;
+    private javax.swing.JMenu mnuCatalog;
     private javax.swing.JMenuItem miToggleFields;
     private javax.swing.JMenu mnuView;
     private javax.swing.JPanel pnlBook;
