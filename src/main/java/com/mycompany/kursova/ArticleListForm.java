@@ -23,14 +23,12 @@ public class ArticleListForm extends javax.swing.JFrame {
     private final DefaultListModel<Article> listModel = new DefaultListModel<>();
     private final DefaultComboBoxModel<Article> comboModel = new DefaultComboBoxModel<>();
     private final String[] COLUMNS = {"Код", "Група", "Заглавие", "ISBN", "Цена", "Издателство"};
-    
     private final DefaultTableModel tableModel = new DefaultTableModel(COLUMNS, 0) {
         @Override
         public boolean isCellEditable(int row, int column) {
             return false;
         }
     };
-
     private List<Article> shown = new ArrayList<>();
     private int total = 0;
     private final Connect db;
