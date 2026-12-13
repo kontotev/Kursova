@@ -157,8 +157,8 @@ public class LoginForm extends javax.swing.JFrame {
                     JOptionPane.ERROR_MESSAGE);
             return;
         }
-        txtUser.setBackground(normalBg);
-        pwdPass.setText("");
+        new MainForm(db).setVisible(true);
+        dispose();
     }//GEN-LAST:event_btnLoginActionPerformed
 
     public static void main(String[] args) {
