@@ -184,6 +184,7 @@ public class MainForm extends javax.swing.JFrame {
         jMenuBar1 = new javax.swing.JMenuBar();
         mnuCatalog = new javax.swing.JMenu();
         miList = new javax.swing.JMenuItem();
+        miEmployees = new javax.swing.JMenuItem();
         mnuView = new javax.swing.JMenu();
         miToggleFields = new javax.swing.JMenuItem();
 
@@ -262,6 +263,9 @@ public class MainForm extends javax.swing.JFrame {
         miList.addActionListener(this::miListActionPerformed);
         mnuCatalog.add(miList);
 
+        miEmployees.setText("Служители...");
+        miEmployees.addActionListener(this::miEmployeesActionPerformed);
+        mnuCatalog.add(miEmployees);
 
         jMenuBar1.add(mnuCatalog);
 
@@ -326,6 +330,10 @@ public class MainForm extends javax.swing.JFrame {
         new ArticleListForm(db).setVisible(true);
     }//GEN-LAST:event_miListActionPerformed
 
+    private void miEmployeesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miEmployeesActionPerformed
+        new EmployeeForm(db).setVisible(true);
+    }//GEN-LAST:event_miEmployeesActionPerformed
+
     private void miToggleFieldsActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miToggleFieldsActionPerformed
         if (!bOnlyReqFields) {
             lblGroup.setVisible(false);
@@ -360,9 +368,10 @@ public class MainForm extends javax.swing.JFrame {
     private javax.swing.JLabel lblStatus;
     private javax.swing.JLabel lblSupplier;
     private javax.swing.JLabel lblUnitPrice;
+    private javax.swing.JMenuItem miEmployees;
     private javax.swing.JMenuItem miList;
-    private javax.swing.JMenu mnuCatalog;
     private javax.swing.JMenuItem miToggleFields;
+    private javax.swing.JMenu mnuCatalog;
     private javax.swing.JMenu mnuView;
     private javax.swing.JPanel pnlBook;
     private javax.swing.JPanel pnlBottom;
